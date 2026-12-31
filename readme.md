@@ -23,6 +23,10 @@ A section for general resources that cover a wide variety of topics.
 - [Permies](https://permies.com/forums) - A large forum about Permaculture.
 - [The Survivor's library](http://www.survivorlibrary.com/library-download.html) - A large collection of homesteading and technology books that have entered the public domain.
 
+### Tools
+
+- [Generator Size Calculator](https://generator-size-calculator-sigma.vercel.app/) - Free tool to size a backup generator for a homestead: pick the appliances to run during an outage and get running watts, motor-start peak, and the generator size class needed.
+
 ## Agriculture
 
 About this section. Optional. Keep this short and focus on the list.
