@@ -25,6 +25,7 @@ A section for general resources that cover a wide variety of topics.
 
 ### Tools
 
+- [Gravel Calculator](https://gravel-calculator-six.vercel.app/) - Free tool to work out tons, cubic yards and bags of gravel for homestead driveways, parking pads, paths and shed bases from length, width, depth and material density.
 - [Generator Size Calculator](https://generator-size-calculator-sigma.vercel.app/) - Free tool to size a backup generator for a homestead: pick the appliances to run during an outage and get running watts, motor-start peak, and the generator size class needed.
 
 ## Agriculture
